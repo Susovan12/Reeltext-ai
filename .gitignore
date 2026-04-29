@@ -1,0 +1,28 @@
+# Environment variables (API keys — never commit!)
+backend/.env
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Temp audio files
+backend/temp/
+*.mp3
+*.wav
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
